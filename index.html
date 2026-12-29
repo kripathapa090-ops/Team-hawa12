@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3b2418">
+  <meta name="description" content="Read Part of Internet by Bilgest in an interactive online book.">
+  <title>Part of Internet — Bilgest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="reader">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Part of Internet home">
+        <span class="brand-mark">P</span>
+        <span><strong>Part of Internet</strong><small>Digital edition · Bilgest</small></span>
+      </a>
+      <div class="top-actions">
+        <button id="contentsBtn" class="quiet-btn" type="button" title="Go to contents">Contents</button>
+        <button id="printBtn" class="quiet-btn" type="button" title="Print this book">Print</button>
+        <button id="fullscreenBtn" class="icon-btn" type="button" aria-label="Toggle fullscreen" title="Fullscreen">⛶</button>
+      </div>
+    </header>
+
+    <section class="book-area" aria-label="Interactive book reader">
+      <div class="ambient-glow"></div>
+      <div class="book-shell" id="bookShell">
+        <div class="book-spine"></div>
+        <div class="page-stack">
+          <div class="under-page" id="underPage">
+            <img id="underImage" alt="">
+          </div>
+          <div class="book-page" id="bookPage">
+            <div class="page-front" id="pageFront">
+              <div class="cover-content">
+                <div class="cover-rule"></div>
+                <p class="cover-kicker">A DIGITAL BOOK</p>
+                <h1>Part of<br><em>Internet</em></h1>
+                <div class="cover-bottom">
+                  <span class="cover-author">BILGEST</span>
+                  <span class="cover-seal">✦</span>
+                </div>
+              </div>
+            </div>
+            <div class="page-back" id="pageBack"></div>
+          </div>
+          <div class="paper-edge"></div>
+        </div>
+      </div>
+      <p class="hint" id="hint">Turn the page to begin reading</p>
+    </section>
+
+    <nav class="reader-controls" aria-label="Book navigation">
+      <button id="prevBtn" class="nav-btn" type="button" aria-label="Previous page" disabled>
+        <span aria-hidden="true">←</span><span>Previous</span>
+      </button>
+      <div class="page-status">
+        <span id="pageLabel">Cover</span>
+        <div class="progress-track"><span id="progressBar"></span></div>
+        <span id="pageCount">1 / 151</span>
+      </div>
+      <button id="nextBtn" class="nav-btn primary" type="button" aria-label="Next page">
+        <span>Next</span><span aria-hidden="true">→</span>
+      </button>
+    </nav>
+
+    <footer class="footer-note">
+      <span>Use the arrows or your keyboard to turn pages</span>
+      <span>Made for the web · <b>Bilgest</b></span>
+    </footer>
+  </main>
+  <script src="book-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
